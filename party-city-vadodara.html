@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PARTY CITY VADODARA | Bespoke Balloon Decor, Baby Shower &amp; Theme Parties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0a12;
+      --card: #161321;
+      --card-border: rgba(245, 158, 11, 0.28);
+      --accent: #f59e0b;
+      --accent-light: #fde68a;
+      --rose: #ec4899;
+      --text: #faf8ff;
+      --muted: #b0acc2;
+      --whatsapp: #25D366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 100px;
+      line-height: 1.5;
+    }
+    .preview-banner {
+      background: linear-gradient(90deg, #d97706, #fde68a, #ec4899);
+      color: #0c0a12;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      padding: 6px 10px;
+      text-transform: uppercase;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header {
+      text-align: center;
+      padding: 28px 18px 22px;
+      background: radial-gradient(circle at top, rgba(236,72,153,0.18), rgba(245,158,11,0.10) 45%, transparent 75%);
+      border-bottom: 1px solid var(--card-border);
+    }
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--accent), var(--rose));
+      box-shadow: 0 8px 28px rgba(236, 72, 153, 0.35);
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 25px;
+      letter-spacing: 1.8px;
+      background: linear-gradient(90deg, var(--accent-light), var(--accent), #f9a8d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+    .tagline {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 460px;
+      margin: 0 auto 14px;
+    }
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid var(--card-border);
+      color: var(--accent-light);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 16px 16px 8px;
+      scrollbar-width: none;
+    }
+    .filters::-webkit-scrollbar { display: none; }
+    .filter-btn {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--rose));
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+      padding: 12px 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background: #1e1a2d;
+      cursor: pointer;
+    }
+    .card-body {
+      padding: 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cat-tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .price-tag {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-light);
+    }
+    .select-btn {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid var(--accent);
+      color: var(--accent-light);
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .select-btn.selected {
+      background: linear-gradient(135deg, var(--accent), var(--rose));
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .booking-box {
+      max-width: 680px;
+      margin: 24px auto 0;
+      padding: 0 16px;
+    }
+    .booking-card {
+      background: var(--card);
+      border: 1px solid var(--accent);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .booking-card h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 19px;
+      color: var(--accent-light);
+      margin-bottom: 6px;
+    }
+    .booking-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 520px) { .form-grid { grid-template-columns: 1fr; } }
+    input, select, textarea {
+      width: 100%;
+      background: #0c0a12;
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-family: inherit;
+    }
+    .wa-submit {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #052e16;
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    .floating-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      max-width: 640px;
+      margin: 0 auto;
+      background: #1b1729;
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.75);
+      z-index: 90;
+    }
+    .floating-bar span { font-size: 13px; font-weight: 700; color: var(--accent-light); }
+    .floating-bar a {
+      background: linear-gradient(135deg, var(--accent), var(--rose));
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .lightbox img { max-width: 100%; max-height: 88vh; border-radius: 12px; border: 1px solid var(--accent); }
+  </style>
+</head>
+<body>
+
+  <div class="preview-banner">✨ SAMPLE 1 PREVIEW — CUSTOM BUILT FOR PARTY CITY VADODARA (GOTRI ROAD) ✨</div>
+
+  <header>
+    <div class="logo-wrap">
+      <img src="https://i.ibb.co/Z6XLpzGw/IMG-20261221-WA0021.jpg" alt="PARTY CITY VADODARA" />
+    </div>
+    <h1>PARTY CITY VADODARA</h1>
+    <p class="tagline">Custom Balloon Decorations, Theme Birthdays, Baby Showers, Welcome Setups &amp; Party Supplies in Vadodara</p>
+    <div class="badge-row">
+      <span class="badge">⭐ 4.6★ Rated on Google</span>
+      <span class="badge">📍 Opp. Yash Complex, Gotri Rd</span>
+      <span class="badge">⚡ 1-Tap WhatsApp Quote</span>
+    </div>
+  </header>
+
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterThemes('all', this)">All Setups (10)</button>
+    <button class="filter-btn" onclick="filterThemes('birthday', this)">Birthday &amp; Kids Themes</button>
+    <button class="filter-btn" onclick="filterThemes('baby', this)">Baby Shower &amp; Welcome</button>
+    <button class="filter-btn" onclick="filterThemes('stage', this)">Grand Stage &amp; Celebrations</button>
+  </div>
+
+  <div class="grid" id="themeGrid"></div>
+
+  <div class="booking-box" id="quoteSection">
+    <div class="booking-card">
+      <h2>Get Instant WhatsApp Quote</h2>
+      <p>Select your favorite setups above, pick your Event Date &amp; Area, and send a direct inquiry to <strong>PARTY CITY VADODARA</strong>.</p>
+      <div class="form-grid">
+        <input type="text" id="clientName" placeholder="Your Name *" />
+        <input type="date" id="eventDate" />
+      </div>
+      <div class="form-grid">
+        <input type="text" id="eventArea" placeholder="Venue / Area (e.g. Gotri, Alkapuri, Vasna)" />
+        <select id="eventType">
+          <option value="Birthday Party Theme Decor">Birthday Party Theme Decor</option>
+          <option value="Baby Shower / Welcome Baby">Baby Shower / Welcome Baby</option>
+          <option value="Anniversary / Surprise Setup">Anniversary / Surprise Setup</option>
+          <option value="Grand Stage / Corporate Event">Grand Stage / Corporate Event</option>
+        </select>
+      </div>
+      <textarea id="customNote" rows="2" placeholder="Any custom color palette, theme character, or budget note..."></textarea>
+      <button class="wa-submit" onclick="sendWhatsAppQuote()">📲 Send Selected Setups on WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="floating-bar">
+    <span id="selectedCount">0 Setups Selected</span>
+    <a href="#quoteSection">Book Event Date →</a>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+    <img id="lightboxImg" src="" alt="Full Preview" />
+  </div>
+
+  <script>
+    const themes = [
+      { id: 1, cat: 'birthday', title: 'Signature Theme Birthday Extravaganza', desc: 'Organic balloon arch, themed backdrop cutouts, cake plinth & warm LED lighting setup.', price: 'Custom Package', img: 'https://i.ibb.co/Z6XLpzGw/IMG-20261221-WA0021.jpg' },
+      { id: 2, cat: 'baby', title: 'Royal Baby Shower & Welcome Setup', desc: 'Pastel balloon clusters, custom welcome signage, floral accents & plush seating arrangement.', price: 'Custom Package', img: 'https://i.ibb.co/tpWHKpTq/IMG-20261221-WA0013.jpg' },
+      { id: 3, cat: 'birthday', title: 'Kids Milestone Balloon & Prop Studio', desc: 'Vibrant character props, custom name board & full photo-booth styling for kids birthdays.', price: 'Custom Package', img: 'https://i.ibb.co/MxwPvp0c/IMG-20261221-WA0014.jpg' },
+      { id: 4, cat: 'stage', title: 'Grand Celebration Stage & Shimmer Wall', desc: 'Metallic shimmer backdrop, designer balloon garland & spotlight setup for halls and banquets.', price: 'Custom Package', img: 'https://i.ibb.co/ksPW6ny2/IMG-20261221-WA0012.jpg' },
+      { id: 5, cat: 'baby', title: 'Pastel Elegance Naming & Baby Decor', desc: 'Soft pastel balloons, baby blocks & floral frame tailored for home or banquet celebrations.', price: 'Custom Package', img: 'https://i.ibb.co/XfDTgYTP/IMG-20261221-WA0015.jpg' },
+      { id: 6, cat: 'birthday', title: 'First Birthday Ring & Arch Backdrop', desc: 'Designer circular ring arch, neon sign & coordinated cake table styling.', price: 'Custom Package', img: 'https://i.ibb.co/8Lt3gbRb/IMG-20261221-WA0011.jpg' },
+      { id: 7, cat: 'stage', title: 'Luxury Anniversary & Couple Surprise Setup', desc: 'Romantic fairy lights, rose-gold & chrome balloons with personalized message marquee.', price: 'Custom Package', img: 'https://i.ibb.co/Z05j8Pz/IMG-20261221-WA0017.jpg' },
+      { id: 8, cat: 'birthday', title: 'Custom Cartoon & Jungle Safari Theme', desc: '3D theme standees, lush balloon pillars & customized party props for grand celebrations.', price: 'Custom Package', img: 'https://i.ibb.co/XfP2g6MF/IMG-20261221-WA0018.jpg' },
+      { id: 9, cat: 'baby', title: 'Traditional & Modern Baby Shower Fusion', desc: 'Floral-meets-balloon stage decor ideal for Seemantham & welcome baby events.', price: 'Custom Package', img: 'https://i.ibb.co/gMpS0Hg3/IMG-20261221-WA0016.jpg' },
+      { id: 10, cat: 'stage', title: 'Bespoke Event & Party Styling', desc: 'End-to-end indoor & outdoor balloon styling crafted for memorable Vadodara events.', price: 'Custom Package', img: 'https://i.ibb.co/Pzj0Yrwd/IMG-20261221-WA0010.jpg' }
+    ];
+
+    let selected = new Set();
+
+    function renderThemes(filter = 'all') {
+      const grid = document.getElementById('themeGrid');
+      const filtered = filter === 'all' ? themes : themes.filter(t => t.cat === filter);
+      grid.innerHTML = filtered.map(t => `
+        <div class="card">
+          <img class="card-img" src="${t.img}" alt="${t.title}" onclick="openLightbox('${t.img}')" />
+          <div class="card-body">
+            <div>
+              <div class="cat-tag">${t.cat === 'birthday' ? 'Birthday Theme' : t.cat === 'baby' ? 'Baby Shower' : 'Grand Stage'}</div>
+              <div class="card-title">${t.title}</div>
+              <div class="card-desc">${t.desc}</div>
+            </div>
+            <div class="card-footer">
+              <span class="price-tag">${t.price}</span>
+              <button class="select-btn ${selected.has(t.title) ? 'selected' : ''}" onclick="toggleSelect('${t.title.replace(/'/g, "\'")}')">
+                ${selected.has(t.title) ? '✓ Selected' : '+ Select Setup'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterThemes(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderThemes(cat);
+    }
+
+    function toggleSelect(title) {
+      if (selected.has(title)) { selected.delete(title); } else { selected.add(title); }
+      document.getElementById('selectedCount').innerText = `${selected.size} Setup${selected.size === 1 ? '' : 's'} Selected`;
+      const activeCat = document.querySelector('.filter-btn.active').getAttribute('onclick').match(/'(.*?)'/)[1];
+      renderThemes(activeCat);
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').style.display = 'flex';
+    }
+
+    function sendWhatsAppQuote() {
+      const name = document.getElementById('clientName').value.trim() || 'Client';
+      const date = document.getElementById('eventDate').value || 'Not decided yet';
+      const area = document.getElementById('eventArea').value.trim() || 'Vadodara';
+      const type = document.getElementById('eventType').value;
+      const note = document.getElementById('customNote').value.trim();
+      const chosen = selected.size > 0 ? Array.from(selected).map((s, i) => `${i+1}. ${s}`).join('\n') : 'General Inquiry (Please share packages)';
+      const msg = `Hello *PARTY CITY VADODARA*! 🙏\nI checked your digital portfolio and want a quote:\n\n👤 *Name:* ${name}\n🎉 *Occasion:* ${type}\n📅 *Event Date:* ${date}\n📍 *Venue/Area:* ${area}\n\n✨ *Selected Setups:*\n${chosen}\n${note ? `\n📝 *Note:* ${note}` : ''}`;
+      window.open(`https://wa.me/919825523716?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    renderThemes();
+  </script>
+</body>
+</html>
